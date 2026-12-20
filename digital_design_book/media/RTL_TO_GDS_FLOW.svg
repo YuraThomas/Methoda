@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="482pt" height="827pt" viewBox="0.00 0.00 482.00 827.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 822.7)">
+<title>RTL_to_GDS</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-822.7 478.14,-822.7 478.14,4 -4,4"/>
+<!-- rtl -->
+<g id="node1" class="node">
+<title>rtl</title>
+<polygon fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" points="412.83,-818.7 213.38,-818.7 213.38,-777.9 418.83,-777.9 418.83,-812.7 412.83,-818.7"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="412.83,-818.7 412.83,-812.7"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="418.83,-812.7 412.83,-812.7"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-801.6" font-family="Arial" font-size="11.00">Верифицированное RTL описание </text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-788.4" font-family="Arial" font-size="11.00">(Verilog / SystemVerilog)</text>
+</g>
+<!-- synth -->
+<g id="node4" class="node">
+<title>synth</title>
+<path fill="#fff3e0" stroke="#ef6c00" stroke-width="1.5" d="M445.64,-734.9C445.64,-734.9 186.57,-734.9 186.57,-734.9 180.57,-734.9 174.57,-728.9 174.57,-722.9 174.57,-722.9 174.57,-706.1 174.57,-706.1 174.57,-700.1 180.57,-694.1 186.57,-694.1 186.57,-694.1 445.64,-694.1 445.64,-694.1 451.64,-694.1 457.64,-700.1 457.64,-706.1 457.64,-706.1 457.64,-722.9 457.64,-722.9 457.64,-728.9 451.64,-734.9 445.64,-734.9"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-717.8" font-family="Arial" font-size="11.00">1. Логический синтез (получение схемы из RTL) </text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-704.6" font-family="Arial" font-size="11.00">(Logic Synthesis)</text>
+</g>
+<!-- rtl&#45;&gt;synth -->
+<g id="edge1" class="edge">
+<title>rtl-&gt;synth</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-777.15C316.1,-777.15 316.1,-745.46 316.1,-745.46"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-745.46 316.1,-737.46 313.3,-745.46 318.9,-745.46"/>
+</g>
+<!-- lib -->
+<g id="node2" class="node">
+<title>lib</title>
+<polygon fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" points="132.21,-734.9 0,-734.9 0,-694.1 138.21,-694.1 138.21,-728.9 132.21,-734.9"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="132.21,-734.9 132.21,-728.9"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="138.21,-728.9 132.21,-728.9"/>
+<text xml:space="preserve" text-anchor="middle" x="69.1" y="-717.8" font-family="Arial" font-size="11.00">Библиотеки (.lib / .lef)</text>
+<text xml:space="preserve" text-anchor="middle" x="69.1" y="-704.6" font-family="Arial" font-size="11.00">и ограничения (.sdc)</text>
+</g>
+<!-- lib&#45;&gt;synth -->
+<g id="edge10" class="edge">
+<title>lib-&gt;synth</title>
+<path fill="none" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="5,2" d="M138.89,-715C138.89,-715 164.15,-715 164.15,-715"/>
+<polygon fill="#1565c0" stroke="#1565c0" stroke-width="1.2" points="164.15,-717.8 172.15,-715 164.15,-712.2 164.15,-717.8"/>
+</g>
+<!-- pdk -->
+<g id="node3" class="node">
+<title>pdk</title>
+<polygon fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5" points="144.82,-146.5 33.39,-146.5 33.39,-105.7 150.82,-105.7 150.82,-140.5 144.82,-146.5"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="144.82,-146.5 144.82,-140.5"/>
+<polyline fill="none" stroke="#1565c0" stroke-width="1.5" points="150.82,-140.5 144.82,-140.5"/>
+<text xml:space="preserve" text-anchor="middle" x="92.1" y="-129.4" font-family="Arial" font-size="11.00">Правила фабрики</text>
+<text xml:space="preserve" text-anchor="middle" x="92.1" y="-116.2" font-family="Arial" font-size="11.00">(EM / DRC / LVS)</text>
+</g>
+<!-- signoff -->
+<g id="node11" class="node">
+<title>signoff</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M433.42,-153.1C433.42,-153.1 198.78,-153.1 198.78,-153.1 192.78,-153.1 186.78,-147.1 186.78,-141.1 186.78,-141.1 186.78,-111.1 186.78,-111.1 186.78,-105.1 192.78,-99.1 198.78,-99.1 198.78,-99.1 433.42,-99.1 433.42,-99.1 439.42,-99.1 445.42,-105.1 445.42,-111.1 445.42,-111.1 445.42,-141.1 445.42,-141.1 445.42,-147.1 439.42,-153.1 433.42,-153.1"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-136" font-family="Arial" font-size="11.00">7. Финальная верификация</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-122.8" font-family="Arial" font-size="11.00">(Signoff: Функциональная верификация с sdf,</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-109.6" font-family="Arial" font-size="11.00"> IR, EM, power, STA, DRC, LVS)</text>
+</g>
+<!-- pdk&#45;&gt;signoff -->
+<g id="edge11" class="edge">
+<title>pdk-&gt;signoff</title>
+<path fill="none" stroke="#1565c0" stroke-width="1.2" stroke-dasharray="5,2" d="M151.54,-126C151.54,-126 176.39,-126 176.39,-126"/>
+<polygon fill="#1565c0" stroke="#1565c0" stroke-width="1.2" points="176.39,-128.8 184.39,-126 176.39,-123.2 176.39,-128.8"/>
+</g>
+<!-- netlist -->
+<g id="node5" class="node">
+<title>netlist</title>
+<polygon fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.5" points="368.22,-651.1 257.99,-651.1 257.99,-615.1 374.22,-615.1 374.22,-645.1 368.22,-651.1"/>
+<polyline fill="none" stroke="#6a1b9a" stroke-width="1.5" points="368.22,-651.1 368.22,-645.1"/>
+<polyline fill="none" stroke="#6a1b9a" stroke-width="1.5" points="374.22,-645.1 368.22,-645.1"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-629.8" font-family="Arial" font-size="11.00">Gate-Level Netlist</text>
+</g>
+<!-- synth&#45;&gt;netlist -->
+<g id="edge2" class="edge">
+<title>synth-&gt;netlist</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-693.54C316.1,-693.54 316.1,-661.59 316.1,-661.59"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-661.59 316.1,-653.59 313.3,-661.59 318.9,-661.59"/>
+</g>
+<!-- floorplan -->
+<g id="node6" class="node">
+<title>floorplan</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M390.33,-572.1C390.33,-572.1 241.88,-572.1 241.88,-572.1 235.88,-572.1 229.88,-566.1 229.88,-560.1 229.88,-560.1 229.88,-543.3 229.88,-543.3 229.88,-537.3 235.88,-531.3 241.88,-531.3 241.88,-531.3 390.33,-531.3 390.33,-531.3 396.33,-531.3 402.33,-537.3 402.33,-543.3 402.33,-543.3 402.33,-560.1 402.33,-560.1 402.33,-566.1 396.33,-572.1 390.33,-572.1"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-555" font-family="Arial" font-size="11.00">2. Планирование кристалла</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-541.8" font-family="Arial" font-size="11.00">(Floorplanning &amp; Power Grid)</text>
+</g>
+<!-- netlist&#45;&gt;floorplan -->
+<g id="edge3" class="edge">
+<title>netlist-&gt;floorplan</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-614.63C316.1,-614.63 316.1,-582.5 316.1,-582.5"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-582.5 316.1,-574.5 313.3,-582.5 318.9,-582.5"/>
+</g>
+<!-- place -->
+<g id="node7" class="node">
+<title>place</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M371.99,-488.3C371.99,-488.3 260.22,-488.3 260.22,-488.3 254.22,-488.3 248.22,-482.3 248.22,-476.3 248.22,-476.3 248.22,-459.5 248.22,-459.5 248.22,-453.5 254.22,-447.5 260.22,-447.5 260.22,-447.5 371.99,-447.5 371.99,-447.5 377.99,-447.5 383.99,-453.5 383.99,-459.5 383.99,-459.5 383.99,-476.3 383.99,-476.3 383.99,-482.3 377.99,-488.3 371.99,-488.3"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-471.2" font-family="Arial" font-size="11.00">3. Размещение ячеек</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-458" font-family="Arial" font-size="11.00">(Placement)</text>
+</g>
+<!-- floorplan&#45;&gt;place -->
+<g id="edge4" class="edge">
+<title>floorplan-&gt;place</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-530.55C316.1,-530.55 316.1,-498.86 316.1,-498.86"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-498.86 316.1,-490.86 313.3,-498.86 318.9,-498.86"/>
+</g>
+<!-- cts -->
+<g id="node8" class="node">
+<title>cts</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M393.38,-404.5C393.38,-404.5 238.83,-404.5 238.83,-404.5 232.83,-404.5 226.83,-398.5 226.83,-392.5 226.83,-392.5 226.83,-375.7 226.83,-375.7 226.83,-369.7 232.83,-363.7 238.83,-363.7 238.83,-363.7 393.38,-363.7 393.38,-363.7 399.38,-363.7 405.38,-369.7 405.38,-375.7 405.38,-375.7 405.38,-392.5 405.38,-392.5 405.38,-398.5 399.38,-404.5 393.38,-404.5"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-387.4" font-family="Arial" font-size="11.00">4. Синтез клокового дерева </text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-374.2" font-family="Arial" font-size="11.00">(Clock Tree Synthesis)</text>
+</g>
+<!-- place&#45;&gt;cts -->
+<g id="edge5" class="edge">
+<title>place-&gt;cts</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-446.75C316.1,-446.75 316.1,-415.06 316.1,-415.06"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-415.06 316.1,-407.06 313.3,-415.06 318.9,-415.06"/>
+</g>
+<!-- route -->
+<g id="node9" class="node">
+<title>route</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M401.02,-320.7C401.02,-320.7 231.19,-320.7 231.19,-320.7 225.19,-320.7 219.19,-314.7 219.19,-308.7 219.19,-308.7 219.19,-291.9 219.19,-291.9 219.19,-285.9 225.19,-279.9 231.19,-279.9 231.19,-279.9 401.02,-279.9 401.02,-279.9 407.02,-279.9 413.02,-285.9 413.02,-291.9 413.02,-291.9 413.02,-308.7 413.02,-308.7 413.02,-314.7 407.02,-320.7 401.02,-320.7"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-303.6" font-family="Arial" font-size="11.00">5. Трассировка межсоединений </text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-290.4" font-family="Arial" font-size="11.00">(Routing)</text>
+</g>
+<!-- cts&#45;&gt;route -->
+<g id="edge6" class="edge">
+<title>cts-&gt;route</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-362.95C316.1,-362.95 316.1,-331.26 316.1,-331.26"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-331.26 316.1,-323.26 313.3,-331.26 318.9,-331.26"/>
+</g>
+<!-- chip_finish -->
+<g id="node10" class="node">
+<title>chip_finish</title>
+<path fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5" d="M462.14,-236.9C462.14,-236.9 170.07,-236.9 170.07,-236.9 164.07,-236.9 158.07,-230.9 158.07,-224.9 158.07,-224.9 158.07,-208.1 158.07,-208.1 158.07,-202.1 164.07,-196.1 170.07,-196.1 170.07,-196.1 462.14,-196.1 462.14,-196.1 468.14,-196.1 474.14,-202.1 474.14,-208.1 474.14,-208.1 474.14,-224.9 474.14,-224.9 474.14,-230.9 468.14,-236.9 462.14,-236.9"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-219.8" font-family="Arial" font-size="11.00">6. Заполнение пустот филлерами и Tiling (финализация)</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-206.6" font-family="Arial" font-size="11.00">(Chip Finishing: Fillers, Metal Fill)</text>
+</g>
+<!-- route&#45;&gt;chip_finish -->
+<g id="edge7" class="edge">
+<title>route-&gt;chip_finish</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-279.15C316.1,-279.15 316.1,-247.46 316.1,-247.46"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-247.46 316.1,-239.46 313.3,-247.46 318.9,-247.46"/>
+</g>
+<!-- chip_finish&#45;&gt;signoff -->
+<g id="edge8" class="edge">
+<title>chip_finish-&gt;signoff</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-195.53C316.1,-195.53 316.1,-163.62 316.1,-163.62"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-163.62 316.1,-155.62 313.3,-163.62 318.9,-163.62"/>
+</g>
+<!-- gds -->
+<g id="node12" class="node">
+<title>gds</title>
+<path fill="#ffebee" stroke="#c62828" stroke-width="1.5" d="M395.29,-51C395.29,-53.81 359.8,-56.1 316.1,-56.1 272.41,-56.1 236.92,-53.81 236.92,-51 236.92,-51 236.92,-5.1 236.92,-5.1 236.92,-2.29 272.41,0 316.1,0 359.8,0 395.29,-2.29 395.29,-5.1 395.29,-5.1 395.29,-51 395.29,-51"/>
+<path fill="none" stroke="#c62828" stroke-width="1.5" d="M395.29,-51C395.29,-48.19 359.8,-45.9 316.1,-45.9 272.41,-45.9 236.92,-48.19 236.92,-51"/>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-31.35" font-family="Arial" font-size="11.00">GDSII / OASIS</text>
+<text xml:space="preserve" text-anchor="middle" x="316.1" y="-18.15" font-family="Arial" font-size="11.00">(Топология для фабрики)</text>
+</g>
+<!-- signoff&#45;&gt;gds -->
+<g id="edge9" class="edge">
+<title>signoff-&gt;gds</title>
+<path fill="none" stroke="#495057" stroke-width="1.2" d="M316.1,-98.53C316.1,-98.53 316.1,-66.6 316.1,-66.6"/>
+<polygon fill="#495057" stroke="#495057" stroke-width="1.2" points="318.9,-66.6 316.1,-58.6 313.3,-66.6 318.9,-66.6"/>
+</g>
+</g>
+</svg>

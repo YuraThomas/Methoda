@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240pt" height="72pt" viewBox="0.00 0.00 1240.00 72.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 68.4)">
+<title>Cell_Design_Flow_Simple</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-68.4 1235.52,-68.4 1235.52,4 -4,4"/>
+<text xml:space="preserve" text-anchor="start" x="432.95" y="-48.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00">Упрощённый маршрут разработки элементарной ячейки</text>
+<!-- spec -->
+<g id="node1" class="node">
+<title>spec</title>
+<path fill="#d6eaf8" stroke="black" stroke-width="1.5" d="M146.4,-36C146.4,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 146.4,0 146.4,0 152.4,0 158.4,-6 158.4,-12 158.4,-12 158.4,-24 158.4,-24 158.4,-30 152.4,-36 146.4,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="79.2" y="-14.7" font-family="Helvetica,sans-Serif" font-size="11.00">Спецификация</text>
+</g>
+<!-- schematic -->
+<g id="node2" class="node">
+<title>schematic</title>
+<path fill="#d6eaf8" stroke="black" stroke-width="1.5" d="M391.8,-36C391.8,-36 257.4,-36 257.4,-36 251.4,-36 245.4,-30 245.4,-24 245.4,-24 245.4,-12 245.4,-12 245.4,-6 251.4,0 257.4,0 257.4,0 391.8,0 391.8,0 397.8,0 403.8,-6 403.8,-12 403.8,-12 403.8,-24 403.8,-24 403.8,-30 397.8,-36 391.8,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="324.6" y="-21.3" font-family="Helvetica,sans-Serif" font-size="11.00">Схемотехника</text>
+<text xml:space="preserve" text-anchor="middle" x="324.6" y="-8.1" font-family="Helvetica,sans-Serif" font-size="11.00">(схема + ширины W/L)</text>
+</g>
+<!-- spec&#45;&gt;schematic -->
+<g id="edge1" class="edge">
+<title>spec-&gt;schematic</title>
+<path fill="none" stroke="#2c3e50" stroke-width="1.5" d="M158.87,-18C158.87,-18 232.64,-18 232.64,-18"/>
+<polygon fill="#2c3e50" stroke="#2c3e50" stroke-width="1.5" points="232.64,-21.5 242.64,-18 232.64,-14.5 232.64,-21.5"/>
+</g>
+<!-- layout -->
+<g id="node3" class="node">
+<title>layout</title>
+<path fill="#d5f5e3" stroke="black" stroke-width="1.5" d="M661.2,-36C661.2,-36 526.8,-36 526.8,-36 520.8,-36 514.8,-30 514.8,-24 514.8,-24 514.8,-12 514.8,-12 514.8,-6 520.8,0 526.8,0 526.8,0 661.2,0 661.2,0 667.2,0 673.2,-6 673.2,-12 673.2,-12 673.2,-24 673.2,-24 673.2,-30 667.2,-36 661.2,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="594" y="-21.3" font-family="Helvetica,sans-Serif" font-size="11.00">Топология</text>
+<text xml:space="preserve" text-anchor="middle" x="594" y="-8.1" font-family="Helvetica,sans-Serif" font-size="11.00">(PnR-сетка, слои, пины)</text>
+</g>
+<!-- schematic&#45;&gt;layout -->
+<g id="edge2" class="edge">
+<title>schematic-&gt;layout</title>
+<path fill="none" stroke="#2c3e50" stroke-width="1.5" d="M404.34,-18C404.34,-18 502.2,-18 502.2,-18"/>
+<polygon fill="#2c3e50" stroke="#2c3e50" stroke-width="1.5" points="502.2,-21.5 512.2,-18 502.2,-14.5 502.2,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="459.3" y="-20.7" font-family="Helvetica,sans-Serif" font-size="9.00">Netlist</text>
+</g>
+<!-- verify -->
+<g id="node4" class="node">
+<title>verify</title>
+<path fill="#fadbd8" stroke="black" stroke-width="1.5" d="M930.11,-36C930.11,-36 795.71,-36 795.71,-36 789.71,-36 783.71,-30 783.71,-24 783.71,-24 783.71,-12 783.71,-12 783.71,-6 789.71,0 795.71,0 795.71,0 930.11,0 930.11,0 936.11,0 942.11,-6 942.11,-12 942.11,-12 942.11,-24 942.11,-24 942.11,-30 936.11,-36 930.11,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="862.91" y="-21.3" font-family="Helvetica,sans-Serif" font-size="11.00">Верификация</text>
+<text xml:space="preserve" text-anchor="middle" x="862.91" y="-8.1" font-family="Helvetica,sans-Serif" font-size="11.00">(DRC + LVS)</text>
+</g>
+<!-- layout&#45;&gt;verify -->
+<g id="edge3" class="edge">
+<title>layout-&gt;verify</title>
+<path fill="none" stroke="#2c3e50" stroke-width="1.5" d="M673.59,-18C673.59,-18 770.79,-18 770.79,-18"/>
+<polygon fill="#2c3e50" stroke="#2c3e50" stroke-width="1.5" points="770.79,-21.5 780.79,-18 770.79,-14.5 770.79,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="728.46" y="-20.7" font-family="Helvetica,sans-Serif" font-size="9.00">GDSII</text>
+</g>
+<!-- characterize -->
+<g id="node5" class="node">
+<title>characterize</title>
+<path fill="#e8daef" stroke="black" stroke-width="1.5" d="M1219.52,-36C1219.52,-36 1085.12,-36 1085.12,-36 1079.12,-36 1073.12,-30 1073.12,-24 1073.12,-24 1073.12,-12 1073.12,-12 1073.12,-6 1079.12,0 1085.12,0 1085.12,0 1219.52,0 1219.52,0 1225.52,0 1231.52,-6 1231.52,-12 1231.52,-12 1231.52,-24 1231.52,-24 1231.52,-30 1225.52,-36 1219.52,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="1152.32" y="-21.3" font-family="Helvetica,sans-Serif" font-size="11.00">Характеризация</text>
+<text xml:space="preserve" text-anchor="middle" x="1152.32" y="-8.1" font-family="Helvetica,sans-Serif" font-size="11.00">(.lib, .lef, DDK)</text>
+</g>
+<!-- verify&#45;&gt;characterize -->
+<g id="edge4" class="edge">
+<title>verify-&gt;characterize</title>
+<path fill="none" stroke="#2c3e50" stroke-width="1.5" d="M942.76,-18C942.76,-18 1060.21,-18 1060.21,-18"/>
+<polygon fill="#2c3e50" stroke="#2c3e50" stroke-width="1.5" points="1060.21,-21.5 1070.21,-18 1060.21,-14.5 1060.21,-21.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1007.61" y="-31.5" font-family="Helvetica,sans-Serif" font-size="9.00">Чистая</text>
+<text xml:space="preserve" text-anchor="middle" x="1007.61" y="-20.7" font-family="Helvetica,sans-Serif" font-size="9.00">топология</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+{signal: [
+  {name: 'clk', wave: 'p.........................'},
+  {name: 'vld_12b', wave: '010....10....10....10.....'},
+  {name: 'rdy_12b', wave: '1.01....0....10..1..0....1'},
+  {name: 'trans_in', wave:  '070....70....70....70.....'},
+  {name: 'in_12b', wave:  'x4.....4.....4.....4.....x', data: ['ABC', 'DEF', 'GHI', 'JKL']},
+  {name: 'buf_reg', wave:  '0.4.....5.....4.....5.....', data: ['0ABC', 'DAEF', 'DGHI', 'JGKL']},
+  {name: 'state', wave:  '3.4.....56...34.....56...3', data: ['EMP', '1ST', 'SPC', '3RD', 'EMP', '1ST', 'SPC', '3RD', 'EMP']},
+  {name: 'out_8b', wave:  '0.4.....56....4.....56....', data: ['BC', 'DA', 'EF', 'HI', 'JG', 'KL']},
+  {name: 'trans_out', wave:  '0.70....70..70..70..70..70'},
+  {name: 'vld_8b', wave:  '0.10....1....01..0..1....0'},
+  {name: 'rdy_8b', wave:  '1..0..1..0..10..10..10..10'},
+]}
