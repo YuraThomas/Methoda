@@ -14,7 +14,7 @@
 
 **RISC-V процессор (Lars Luchterhandt, открытая технология IHP-130)**
 
-<img src="media/Lars_Luchterhandt_RISC-V_IHP.jpg" style="width: 45%; height: auto;" />
+<img src="media/Lars_Luchterhandt_RISC-V_IHP.jpg" style="width: 65%; height: auto;" />
 
  **Тестовая микросхема-носитель, созданная для проверки и характеризации в кремнии 18 независимых open-source блоков**
 
@@ -39,7 +39,7 @@
 
 Для визуализации описанного выше авторы привели упрощенный RTL to GDS маршрут:
 
-<img src="media/RTL_TO_GDS_FLOW.svg" style="width: 80%; height: auto;" />
+<img src="media/RTL_TO_GDS_FLOW.svg" style="width: 50%; height: auto;" />
 
 <div class="page"/>
 
