@@ -258,7 +258,7 @@ $F = \overline {G}$
 
 То есть, по сути мы легко реализуем функцию вида **~((~sel & in_0) | (sel & in_1))**, получив инверсный выход мультиплексора, а затем поставим инвертор для получения прямого значения out. Таким образом, получаем схему, представленную ниже:
 
-<img src ="media/MUX_DDK_SCHEM.svg" style="width: 80%; height: auto;" />
+<img src ="media/MUX_DDK_SCHEM.svg" style="width: 50%; height: auto;" />
 
 Как читатель видит, в данной реализации мультиплексора "на транзисторах" всего 12 транзисторов, если бы мы реализовывали его на элементарных ячейках, то вышло бы у нас 14 транзисторов. Однако, в реальности площадь ячейки будет процентов на 30 меньше из-за того, что при реализации его как элементарной ячейки транзисторы "накладываются" друг на друга.
 
@@ -393,7 +393,7 @@ wire out = (a) ? b : 1'd0;
 В качестве схемы ответ будет выглядеть как:
 
 
-<img src ="media/MUX_AS_AND_CELL.svg" style="width: 50%; height: auto;" />
+<img src ="media/MUX_AS_AND_CELL.svg" style="width: 40%; height: auto;" />
 
 <div class="page"/>
 
@@ -447,7 +447,7 @@ wire out = a ^ c ^ b;
 
 Перенесем напрямую данную таблицу истинности в LUT:
 
-<img src ="media/LUT_XOR_EXAMPLE.svg" style="width: 60%; height: auto;" />
+<img src ="media/LUT_XOR_EXAMPLE.svg" style="width: 45%; height: auto;" />
 
 
 
